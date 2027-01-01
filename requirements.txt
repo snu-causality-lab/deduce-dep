@@ -10,4 +10,4 @@ matplotlib~=3.8.3
 seaborn~=0.13.2
 statsmodels~=0.14.1
 setuptools~=84.1.0
-filelock~=3.20.3
+filelock~=4.3.0
